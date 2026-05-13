@@ -1,0 +1,82 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace lojaoderoupa
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        { 
+            int opcao = 0;
+            while (opcao != 5)
+            {
+                Console.Clear(); // limpe a tela
+                Console.ForegroundColor = ConsoleColor.Green;
+                Console.WriteLine(@"
+               
+██╗░░░░░░█████╗░░░░░░██╗░█████╗░░█████╗░  ██████╗░███████╗  ██████╗░░█████╗░██╗░░░██╗██████╗░░█████╗░
+██║░░░░░██╔══██╗░░░░░██║██╔══██╗██╔══██╗  ██╔══██╗██╔════╝  ██╔══██╗██╔══██╗██║░░░██║██╔══██╗██╔══██╗
+██║░░░░░██║░░██║░░░░░██║███████║██║░░██║  ██║░░██║█████╗░░  ██████╔╝██║░░██║██║░░░██║██████╔╝███████║
+██║░░░░░██║░░██║██╗░░██║██╔══██║██║░░██║  ██║░░██║██╔══╝░░  ██╔══██╗██║░░██║██║░░░██║██╔═══╝░██╔══██║
+███████╗╚█████╔╝╚█████╔╝██║░░██║╚█████╔╝  ██████╔╝███████╗  ██║░░██║╚█████╔╝╚██████╔╝██║░░░░░██║░░██║
+╚══════╝░╚════╝░░╚════╝░╚═╝░░╚═╝░╚════╝░  ╚═════╝░╚══════╝  ╚═╝░░╚═╝░╚════╝░░╚═════╝░╚═╝░░░░░╚═╝░░╚═╝");
+                Console.WriteLine("\n seja bem vindo ao lojao de roupas!\n");
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.WriteLine("\n 1 - cadastrar lojao");
+                Console.ForegroundColor = ConsoleColor.Blue;
+                Console.WriteLine("\n 2 - cadastrar vendedor");
+                Console.ForegroundColor = ConsoleColor.Yellow;
+                Console.WriteLine("\n 3 - cadastrar fornecedores");
+                Console.ForegroundColor = ConsoleColor.Magenta;
+                Console.WriteLine("\n 4 - dados pessoais");
+                Console.ForegroundColor = ConsoleColor.Cyan;
+                Console.WriteLine("\n 5 - sair");
+
+                Console.ResetColor();
+
+                var input = Console.ReadLine();
+                if (!int.TryParse(input, out opcao))
+                {
+                    Console.WriteLine("Opção inválida. Pressione uma tecla para continuar...");
+                    Console.ReadKey();
+                    continue;
+                }
+
+                switch (opcao)
+                {
+                    case 1:
+                        Console.WriteLine("Cadastrar lojao selecionado.");
+                        // implementar lógica aqui
+                        break;
+                    case 2:
+                        Console.WriteLine("Cadastrar vendedor selecionado.");
+                        // implementar lógica aqui
+                        break;
+                    case 3:
+                        Console.WriteLine("Cadastrar fornecedores selecionado.");
+                        // implementar lógica aqui
+                        break;
+                    case 4:
+                        Console.WriteLine("Dados pessoais selecionado.");
+                        // implementar lógica aqui
+                        break;
+                    case 5:
+                        Console.WriteLine("Saindo...");
+                        break;
+                    default:
+                        Console.WriteLine("Opção não reconhecida. Tente novamente.");
+                        break;
+                }
+
+                if (opcao != 5)
+                {
+                    Console.WriteLine("Pressione qualquer tecla para voltar ao menu...");
+                    Console.ReadKey();
+                }
+            }
+        }
+    }
+}

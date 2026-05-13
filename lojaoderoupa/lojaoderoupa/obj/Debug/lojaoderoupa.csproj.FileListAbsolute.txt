@@ -1,0 +1,7 @@
+C:\Users\lucas.fmfaria\Documents\lojaoderoupa\lojaoderoupa\lojaoderoupa\bin\Debug\lojaoderoupa.exe.config
+C:\Users\lucas.fmfaria\Documents\lojaoderoupa\lojaoderoupa\lojaoderoupa\bin\Debug\lojaoderoupa.exe
+C:\Users\lucas.fmfaria\Documents\lojaoderoupa\lojaoderoupa\lojaoderoupa\bin\Debug\lojaoderoupa.pdb
+C:\Users\lucas.fmfaria\Documents\lojaoderoupa\lojaoderoupa\lojaoderoupa\obj\Debug\lojaoderoupa.csproj.AssemblyReference.cache
+C:\Users\lucas.fmfaria\Documents\lojaoderoupa\lojaoderoupa\lojaoderoupa\obj\Debug\lojaoderoupa.csproj.CoreCompileInputs.cache
+C:\Users\lucas.fmfaria\Documents\lojaoderoupa\lojaoderoupa\lojaoderoupa\obj\Debug\lojaoderoupa.exe
+C:\Users\lucas.fmfaria\Documents\lojaoderoupa\lojaoderoupa\lojaoderoupa\obj\Debug\lojaoderoupa.pdb
